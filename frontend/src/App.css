@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Dr+Sugiyama&display=swap');
+
 @import "tailwindcss";
 
 
@@ -9,96 +9,55 @@
     --color-main-green: #526B38;
     --color-light-green: #A8A152;
     --color-brown: #7B563C;
+    --color-pale-green: #B2BCA8;
 
-    --font-sugiyama: "Dr Sugiyama", cursive;
-
-    --background-image-cheetah-background: url('assets/cheetah-background.png');
     --background-image-nails: url('assets/nails-circle.jpeg');
+    --background-image-red-nails: url('assets/red-nails.png');
 
-    --shadow-button: 0 4px 4px rgba(0, 0, 0, 0.5)
 
+}
+
+@utility icon-sharp{
     
+    & rect {
+    rx: 0;
+    ry: 0;
+  }
 
 }
 
+
 @font-face {
-    font-family: Merchant;
+    font-family: perandoryRegular;
     font-style: normal;
-    font-weight: 100;
     font-display: swap;
-    src: url("./assets/fonts/Merchant-Thin.ttf") format("truetype")
+    ascent-override: 90%;
+    descent-override: 15%;
+    src: url("./assets/fonts/perandory-regular.otf") format("opentype")
 }
 @font-face {
-    font-family: Merchant;
+    font-family: perandorySemiCondensed;
     font-style: normal;
-    font-weight: 200;
     font-display: swap;
-    src: url("./assets/fonts/Merchant-ExtraLight.ttf") format("truetype")
+    ascent-override: 90%;
+    descent-override: 15%;
+    src: url("./assets/fonts/perandory-semi-condensed.otf") format("opentype")
 }
 @font-face {
-    font-family: Merchant;
+    font-family: perandoryCondensed;
     font-style: normal;
-    font-weight: 300;
     font-display: swap;
-    line-height: 1;
-    src: url("./assets/fonts/Merchant-Light.ttf") format("truetype")
+    ascent-override: 90%;
+    descent-override: 15%;
+    src: url("./assets/fonts/perandory-condensed.otf") format("opentype")
 }
 @font-face {
-    font-family: Merchant;
+    font-family: sloop;
     font-style: normal;
-    font-weight: 400;
     font-display: swap;
-    line-height: 1;
-    src: url("./assets/fonts/Merchant-Regular.ttf") format("truetype")
+    src: url("./assets/fonts/Sloop-ScriptThree.ttf") format("truetype")
 }
-@font-face {
-    font-family: Merchant;
-    font-style: normal;
-    font-weight: 500;
-    font-display: swap;
-    line-height: 1;
-    src: url("./assets/fonts/Merchant-Medium.ttf") format("truetype")
-}
-@font-face {
-    font-family: Merchant;
-    font-style: normal;
-    font-weight: 600;
-    font-display: swap;
-    line-height: 1;
-    src: url("./assets/fonts/Merchant-SemiBold.ttf") format("truetype")
-}
-@font-face {
-    font-family: Merchant;
-    font-style: normal;
-    font-weight: 700;
-    line-height: 1;
-    font-display: swap;
-    src: url("./assets/fonts/Merchant-Bold.ttf") format("truetype")
-}
-@font-face {
-    font-family: Merchant;
-    font-style: normal;
-    font-weight: 800;
-    font-display: swap;
-    line-height: 1;
-    src: url("./assets/fonts/Merchant-ExtraBold.ttf") format("truetype")
-}
-@font-face {
-    font-family: Merchant;
-    font-style: normal;
-    font-weight: 900;
-    font-display: swap;
-    line-height: 1;
-    src: url("./assets/fonts/Merchant-Black.ttf") format("truetype")
-}
-@font-face {
-    font-family: Amoresa;
-    font-style: normal;
-    font-weight: 400 700;
-    font-display: swap;
-    line-height: 1;
-    src: url("./assets/fonts/Amoresa Regular.otf") format("opentype")
-}
+
 
 
 
@@ -109,7 +68,14 @@
     }
 
     html{
-        background-color: #F1E5D6;
+      background: #F1E5D6;
+    }
+
+    html, body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
     
     
