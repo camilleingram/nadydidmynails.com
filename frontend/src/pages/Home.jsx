@@ -14,22 +14,22 @@ import homeImg from "../assets/nails-holder_.jpeg"
 
 const Home = () => {
 
-  const bgSizeLine = "SMALL MEDIUM LARGE EXTRA-LARGE"
-  const [bgSizes, setBgSizes] = useState([bgSizeLine])
+  const bgTextLine = "SMALL MEDIUM LARGE EXTRA-LARGE"
+  const [bgLines, setBgLines] = useState([bgTextLine])
   const perfectFitRef = useRef(null)
-  const bgSizeTextRef = useRef(null)
-  const addtobgSizes = (lines) => {
+  const bgTextRef = useRef(null)
+  const addToBgLines = (lines) => {
     for(let i = 1; i < lines ; i++) {
-      setBgSizes(Array(lines).fill(bgSizeLine))
+      setBgLines(Array(lines).fill(bgTextLine))
     }
   }
   React.useEffect(() => {
     document.fonts.ready.then(() => {
       const perfectHeight = perfectFitRef.current.clientHeight
-      const bgTextHeight = bgSizeTextRef.current.clientHeight
+      const bgTextHeight = bgTextRef.current.clientHeight
       
       const lines = Math.ceil(perfectHeight / bgTextHeight)
-      addtobgSizes(lines)
+      addToBgLines(lines)
     })
   }, [])
 
@@ -90,10 +90,10 @@ const Home = () => {
     <section className=" w-full  min-h-[17rem] flex flex-col justify-between items-center relative mt-4.5 mb-4 md:min-h-[20rem]" ref={perfectFitRef} id="perfectFit">
       <div className="flex flex-col z-10 h-full">
         {
-          bgSizes.map((line, index) => {
+          bgLines.map((line, index) => {
             return <p 
             className="font-[perandoryRegular] text-[2rem] text-nowrap leading-none text-soft-black/16 sm:text-[3rem] md:text-[3.75rem]" 
-            ref={index === 0 ? bgSizeTextRef : null} key={index}>{line}</p>
+            ref={index === 0 ? bgTextRef : null} key={index}>{line}</p>
           })
         }
       </div>
