@@ -1,11 +1,8 @@
 
 import React, { useRef, useState } from 'react'
-import {ArrowRightCircleIcon, ArrowLeftCircleIcon} from "@heroicons/react/24/outline"
-import { SquareArrowRight,  SquareArrowLeft} from "lucide-react"
 import NavBar from "../components/NavBar.jsx"
 import CollectionCard from '../components/CollectionCard.jsx'
 import FavoriteCard from '../components/FavoriteCard.jsx'
-import MailingList from '../components/MailingList.jsx'
 import Footer from "../components/Footer.jsx"
 
 
@@ -38,13 +35,14 @@ const Home = () => {
   return (
    <div className="w-screen h-full overflow-x-clip flex flex-col items-center relative">
 
-    {/* coupon banner */}
-    <div className=" py-2 md:py-3 w-full bg-burgundy flex items-center justify-center">
-      <h4 className="text-off-white font-[perandoryRegular] text-[0.875rem] ">GET 10% OFF YOUR PURCHASE USE CODE NDMNLAUNCH</h4>
+    {/* COUPON BANNER */}
+    <div className=" py-1 md:py-2 w-full bg-burgundy flex items-center justify-center">
+      <h4 className="text-off-white font-[perandorySemiCondensed] text-[0.75rem] ">GET 10% OFF YOUR PURCHASE USE CODE NDMNLAUNCH</h4>
     </div>
     
     <NavBar/>
     
+    {/* hero images */}
     <section className=" w-full overflow-clip">
       <div className="h-full w-full">
         <img src={homeImg} alt="Nails around a vinyl" className=" w-full aspect-4/3 object-cover object-center"/>
@@ -63,13 +61,12 @@ const Home = () => {
       </div>
     </div>
 
-    {/* collection section */}
-    <section className="w-full px-2 pt-6 pb-10 flex flex-col gap-8 md:pt-6 md:px-4">
+    {/* COLLECTIONS SECTION */}
+    <section className="w-full px-2 pt-6 pb-10 flex flex-col gap-8  md:px-4">
 
       <div className="flex justify-between">
-        <h2 className="font-[sloop] text-[2.25rem] ">Shop by Collection</h2>
-        <button className="font-[perandoryCondensed] text-soft-black underline translate-y-7 self-end">Shop all sets</button>
-
+        <h2 className="font-[sloop] text-soft-black text-[2.25rem] ">Shop by Collection</h2>
+        <button className="font-[perandoryCondensed] text-soft-black underline translate-y-7 self-end sm:text-[1.125rem]">Shop all sets</button>
       </div>
       
     
@@ -86,7 +83,7 @@ const Home = () => {
       
     </section>
 
-    {/* size guide button*/}
+    {/* SIZE GUIDE BUTTON */}
     <section className=" w-full  min-h-[17rem] flex flex-col justify-between items-center relative mt-4.5 mb-4 md:min-h-[20rem]" ref={perfectFitRef} id="perfectFit">
       <div className="flex flex-col z-10 h-full">
         {
@@ -106,12 +103,12 @@ const Home = () => {
       </div>
     </section>
 
-    {/*nadys favs */}
+    {/* NADYS FAVS */}
     <section className=" w-full px-2 pt-8 pb-12 flex flex-col gap-8 md:px-4">
 
       <div className="flex justify-between">
-        <h2 className="font-[sloop] text-[2.25rem]">Nady's Favorites</h2>
-        <button className="font-[perandoryCondensed] text-soft-black self-end translate-y-7 underline">View all</button>
+        <h2 className="font-[sloop] text-[2.25rem] ">Nady's Favorites</h2>
+        <button className="font-[perandoryCondensed] text-soft-black self-end translate-y-7 underline sm:text-[1.125rem]">View all</button>
       </div>
       
       
@@ -120,7 +117,6 @@ const Home = () => {
         <FavoriteCard/>
         <FavoriteCard/>
         <FavoriteCard/>
-        
       </div>
     </section>
     

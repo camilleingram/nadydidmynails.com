@@ -1,31 +1,36 @@
 import React from 'react'
+import { BsInstagram, BsTiktok } from "react-icons/bs";
 
 const Footer = () => {
   return (
-    <footer className=" bg-main-green w-full min-h-[25rem] flex flex-wrap content-evenly  justify-center text-off-white sm:min-h-[20rem] md:min-h-[16rem] md:py-4">
-      <div className="flex flex-col items-center gap-4">
-        <p className="font-[perandoryRegular] text-center w-[70%] text-[0.875rem] sm:w-[52%]">Be the first to know about exclusive deals and new releases by joining our mailing list</p>
+    <footer className=" bg-main-green w-full flex flex-wrap justify-center text-off-white py-6">
+      <div className="flex flex-col gap-5 px-6 pt-6">
+        <p className="font-[perandoryCondensed] w-[77%] text-[2.25rem] sm:w-[60%]">Be the first to know about exclusive deals and new releases</p>
         {/* add action and method attributes */}
-        <form name="mailing-list" className="flex flex-col justify-center gap-4 w-[80%] max-w-[21.7rem]  md:flex-row md:gap-0">
+        <form name="mailing-list" className="flex flex-col justify-center self-center gap-4 w-full pb-12">
           <label for="mailing-email" className="sr-only">Enter your email</label>
-          <input type="email" id="mailing-email" placeholder="Email" className="bg-off-white px-2 py-1 font-[perandoryRegular] text-soft-black font-light placeholder:text-soft-black placeholder:opacity-65 shrink-0 md:w-[70%]" />
-          <button type="submit" className="bg-burgundy py-1.5 font-[perandorySemiCondensed] text-off-white  text-center md:w-[30%]">Join now</button>
+          <input type="email" id="mailing-email" placeholder="Email" className="bg-off-white px-2 py-2 font-[perandorySemiCondensed] text-soft-black font-light placeholder:text-soft-black placeholder:opacity-65 shrink-0 md:w-[70%]" />
+          <button type="submit" className="bg-burgundy py-2 font-[perandorySemiCondensed] text-off-white  text-center md:w-[30%]">Join now</button>
         </form>
       </div>
 
-      <div className="flex flex-col gap-5 w-full ">
-        <h3 className="w-[95%] text-center font-[sloop] text-[2.5rem]  md:text-[2.25rem] lg:text-[2rem]">Nadydidmynails</h3>
-        <div className=" w-full grid grid-cols-3 gap-y-3 text-center font-[perandorySemiCondensed] text-[0.875rem] sm:flex-nowrap sm:w-[65%] sm:justify-between">
-            <p className="w-auto sm:text-nowrap">contact us</p>
-            <p className="w-auto sm:text-nowrap">about us</p>
-            <p className="w-auto sm:text-nowrap">sizing guide</p>
-            <p className="w-auto sm:text-nowrap">privacy policy</p>
-            <p className="w-auto sm:text-nowrap">terms of service</p>
-            <p className="w-auto sm:text-nowrap">shipping policy</p>
-        </div>
-        <p className=" w-full text-center font-[perandoryRegular] text-[0.625rem]">&copy; 2026 Nadydidmynails. All rights reserved.</p>
+      <div className="flex flex-col w-full text-off-white border-y border-off-white ">
+        <p className="font-[perandorySemiCondensed] text-[1.25rem] py-2 border-b border-off-white pl-6">contact us</p>
+        <p className="font-[perandorySemiCondensed] text-[1.25rem] py-2 border-b border-off-white pl-6">about us</p>
+        <p className="font-[perandorySemiCondensed] text-[1.25rem] py-2 border-b border-off-white pl-6">sizing guide</p>
+        <p className="font-[perandorySemiCondensed] text-[1.25rem] py-2 pl-6">policies</p>
       </div>
-        
+
+      <div className=" w-full flex flex-col gap-8 items-center justify-center pt-8">
+        <h3 className="w-full text-center font-[sloop] text-[3rem] -translate-x-3  h-[4.75rem]">Nadydidmynails</h3>
+        <div className="flex gap-8">
+          <BsInstagram size={32}/>
+          <BsTiktok size={30}/>
+        </div>
+        <p className=" w-full text-center font-[perandoryRegular] text-[0.75rem]">&copy; 2026 Nadydidmynails. All rights reserved.</p>
+      </div>
+      
+      
     </footer>
   )
 }

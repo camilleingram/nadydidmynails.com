@@ -26,6 +26,12 @@
 
 }
 
+/* @utility icon-thin{
+    path{
+        stroke-width: 1px ;
+    }
+} */
+
 
 @font-face {
     font-family: perandoryRegular;
